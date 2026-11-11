@@ -20,7 +20,9 @@ Hướng dẫn cho Claude Code khi làm việc với repo này.
 3. **Người thiết kế** tạo design trong Canva từ nội dung đã duyệt (tên design: `Bản Tin Giao Thương Tháng X/YYYY`).
 4. Người thiết kế bấm **"Publish as website"** trong Canva + lấy embed code (Share → More → Embed).
 5. Người thiết kế điền **Google Form "BE-HAWEE Bản Tin Giao Thương"** (https://docs.google.com/forms/d/1NCvTCV4od5KF2MJnMEWL_Gl8anEh6sBcGRdpEf-kh6g/edit — 2 trường: Kỳ Phát Hành `YYYY-MM`, Embed Code). **Đây là bước cuối của người thiết kế** — không cần Git, không cần làm thêm gì.
-6. **(TỰ ĐỘNG — Apps Script)** Ngay khi Form submit, Apps Script đọc phản hồi → tạo `archive/thang-X-YYYY.html` → cập nhật `data/archive.json` → push GitHub **(repo này)** → Vercel auto-deploy. Không cần ai can thiệp thủ công.
+6. **(TỰ ĐỘNG)** Form submit → Apps Script (`hawee-giao-thuong/automation/apps-script/form-to-github.gs`) gửi `repository_dispatch` (`new-ban-tin`) → workflow `.github/workflows/sync-ban-tin.yml` chạy `.github/scripts/sync-from-sheet.js`: đọc Sheet phản hồi Form (CSV, secret `SHEET_CSV_URL`) → tạo `archive/thang-X-YYYY.html` + cập nhật `data/archive.json` → push → Vercel deploy.
+   - **Chạy tay khi automation không kích hoạt:** `gh workflow run sync-ban-tin.yml -R hangphuong-91/hawee-giao-thuong-site --ref master` (hoặc GitHub → Actions → "Sync Bản Tin từ Google Sheet" → Run workflow). An toàn chạy lại nhiều lần — tháng đã có sẽ bị bỏ qua.
+   - Lịch sử: tháng 11/2026 không tự lên vì Apps Script vẫn chạy bản cũ (push `submissions/*.json`) sau khi workflow đổi sang `repository_dispatch` ngày 4/10/2026. Đã viết lại Apps Script v2 ngày 11/11/2026.
 7. (Độc lập, không chặn) Người thiết kế move design vào folder Canva **"Đã Publish"** (ID: `FAHOttyBecM`) để lưu trữ — làm bất cứ lúc nào, không ảnh hưởng tới site.
 
 **Lưu ý:** có 2 Google Form khác nhau — Form ở Bước 1 (chi hội nộp tin thô, đầu quy trình) và Form ở Bước 5 (người thiết kế bàn giao embed code, kích hoạt tự động hóa). Đừng nhầm khi troubleshoot.
