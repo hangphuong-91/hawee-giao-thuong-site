@@ -171,6 +171,7 @@ section{position:relative}
 .brief-media.land{aspect-ratio:1376/768}
 .brief-media.sq{aspect-ratio:1/1}
 .brief-media.photo{aspect-ratio:4/3}
+.brief-media.wide32{aspect-ratio:3/2}
 .brief-media .tag{position:absolute;top:12px;left:12px;padding:6px 12px;border-radius:100px;background:rgba(90,7,23,.88);color:#FFE9B8;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 .brief-fig .stamp{right:-12px;bottom:-16px;width:108px;height:108px}
 @media(max-width:600px){.brief-fig .stamp{right:8px;bottom:-14px;width:92px;height:92px}.brief-fig .stamp b{font-size:30px}}
@@ -215,52 +216,29 @@ section{position:relative}
 .fair-shot img{width:100%;height:auto}
 .fair-shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;background:linear-gradient(180deg,transparent,rgba(58,4,16,.85));font-size:11.5px;color:#FFE9B8}
 
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:64px}
-@media(max-width:620px){.stats{grid-template-columns:1fr}}
-.stat{padding:20px 18px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(242,193,78,.28)}
-.stat b{display:block;font-family:'Playfair Display',serif;font-size:clamp(28px,3.6vw,40px);line-height:1;color:var(--gold)}
-.stat span{display:block;margin-top:8px;font-size:13px;color:rgba(255,243,218,.82);line-height:1.45}
-
 .sub-h{font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(22px,2.6vw,30px);margin-bottom:8px;color:#FFF3DA}
 .sub-p{font-size:14.5px;color:rgba(255,243,218,.72);margin-bottom:26px;max-width:640px}
 
-.journey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:64px}
-@media(max-width:820px){.journey{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.journey{grid-template-columns:1fr}}
-.jr{padding:18px 18px 16px;border-radius:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
-.jr .from{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,233,184,.6)}
-.jr .to{font-family:'Playfair Display',serif;font-weight:700;font-size:19px;color:#FFD2E4;margin:4px 0 6px}
-.jr .gain{font-size:13px;color:rgba(255,243,218,.78)}
 
-.join{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:22px;align-items:stretch}
-@media(max-width:900px){.join{grid-template-columns:1fr}}
-.join-card{border-radius:22px;background:#FFF7EC;color:var(--ink);padding:30px 28px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
-@media(max-width:560px){.join-card{padding:24px 18px}}
-.join-card h4{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(24px,3vw,32px);line-height:1.15;color:var(--lacquer);margin-bottom:6px}
-.join-card .sub{font-size:14px;color:var(--ink-2);margin-bottom:18px}
-.perks{display:grid;gap:10px;margin-bottom:22px}
-.perks li{list-style:none;display:flex;gap:12px;align-items:flex-start;font-size:14.5px;line-height:1.5}
-.perks li svg{flex-shrink:0;width:22px;height:22px;margin-top:1px;color:var(--red)}
-.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 22px}
-@media(max-width:420px){.kit{grid-template-columns:1fr}}
-.kit div{border:1px dashed #E2BE86;border-radius:12px;padding:12px 14px;font-size:13px;color:var(--ink-2);background:#FFFDF8}
-.kit b{display:block;color:var(--lacquer);font-size:13.5px}
-.prio{border-radius:22px;padding:28px 24px;background:linear-gradient(165deg,#FFE7A3,var(--gold) 55%,var(--gold-2));color:var(--lacquer);display:flex;flex-direction:column;gap:14px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
-.prio h5{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
-.prio .row{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid rgba(90,7,23,.18)}
-.prio .row:first-of-type{border-top:0;padding-top:0}
-.prio .when{flex-shrink:0;min-width:86px;font-family:'Playfair Display',serif;font-weight:800;font-size:19px;line-height:1.2}
-.prio .who{font-size:14px;line-height:1.45}
-.prio .who b{display:block;font-size:15px}
-.prio small{font-size:11.5px;opacity:.8;margin-top:auto}
-.fine{margin-top:22px;font-size:12px;color:rgba(255,243,218,.6);text-align:center}
+.perk4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:6px 0 40px}
+@media(max-width:900px){.perk4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.perk4{grid-template-columns:1fr}}
+.pk{padding:20px 18px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(242,193,78,.3)}
+.pk-n{display:block;font-family:'Playfair Display',serif;font-weight:800;font-size:22px;color:var(--gold);line-height:1;margin-bottom:12px}
+.pk b{display:block;font-size:16px;color:#FFF3DA;margin-bottom:6px}
+.pk p{font-size:13.5px;color:rgba(255,243,218,.78);line-height:1.5}
+.cta-band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:26px 28px;border-radius:20px;background:#FFF7EC;color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.cta-band > div:first-child{flex:1 1 420px}
+.cta-band h4{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(22px,2.6vw,28px);line-height:1.2;color:var(--lacquer);margin-bottom:6px}
+.cta-band p{font-size:14px;color:var(--ink-2)}
+@media(max-width:560px){.cta-band{padding:22px 18px}}
 
 /* ══ HÁI LỘC ══ */
 .loc-sec{text-align:center;overflow:hidden}
 .branch{position:relative;max-width:900px;margin:0 auto;height:96px}
 .branch svg{width:100%;height:100%}
-.envs{display:flex;justify-content:center;flex-wrap:wrap;gap:18px 22px;max-width:900px;margin:-30px auto 0;padding:0 8px}
-.env{position:relative;width:118px;height:168px;perspective:900px;transform-origin:top center;animation:sway 4s ease-in-out infinite}
+.envs{display:flex;justify-content:center;flex-wrap:wrap;gap:22px 12px;max-width:1000px;margin:-30px auto 0;padding:0 8px}
+.env{position:relative;width:146px;height:200px;perspective:900px;transform-origin:top center;animation:sway 4s ease-in-out infinite}
 .env:nth-child(2n){animation-delay:-1.3s}.env:nth-child(3n){animation-delay:-2.4s}
 @keyframes sway{0%,100%{transform:rotate(-2.4deg)}50%{transform:rotate(2.4deg)}}
 .env::before{content:"";position:absolute;left:50%;top:-26px;width:1.5px;height:28px;background:var(--gold-2)}
@@ -271,11 +249,18 @@ section{position:relative}
 .front::before{content:"";position:absolute;top:0;left:0;right:0;height:46px;border-radius:12px 12px 50% 50%/12px 12px 30px 30px;background:rgba(0,0,0,.12);border-bottom:1.5px solid rgba(242,193,78,.6)}
 .front .seal{position:relative;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE9A8,var(--gold));color:var(--red);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-weight:800;font-size:22px;margin-top:10px}
 .front .lb{margin-top:12px;font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-.back{transform:rotateY(180deg);background:#FFF7EC;border:1.5px solid var(--gold);color:var(--lacquer);font-family:'Playfair Display',serif;font-weight:700;font-size:13.5px;padding:10px 8px;line-height:1.3;text-align:center}
+.back{transform:rotateY(180deg);background:#FFF7EC;border:1.5px solid var(--gold);color:var(--lacquer);font-family:'Playfair Display',serif;font-weight:700;font-size:13px;line-height:1.35;padding:12px 10px;line-height:1.3;text-align:center}
 .back small{display:block;margin-top:8px;font-family:'Montserrat',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
 .env button{position:absolute;inset:0;z-index:2;border-radius:12px}
 .env button:focus-visible{outline:3px solid var(--mg);outline-offset:3px}
-.loc-hint{margin-top:28px;font-size:13px;color:var(--ink-2)}
+.back span{display:block}
+.back span+span{margin-top:6px}
+.loc-hint{margin-top:28px;font-size:13.5px;color:var(--ink-2)}
+.loc-verse{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(16px,2vw,19px);color:var(--mg-dk);line-height:1.5;margin-bottom:26px}
+.env.dim{opacity:.4;filter:saturate(.5)}
+.env.dim,.env.open{animation:none}
+.env.dim button{cursor:default}
+.env.open .back{box-shadow:0 0 0 3px rgba(242,193,78,.45),0 18px 40px rgba(90,7,23,.3)}
 
 /* ══ FOOTER ══ */
 .footer{background:#2A0410;color:rgba(255,243,218,.7);padding:64px 0 0}
@@ -349,8 +334,8 @@ section{position:relative}
 <!-- ══ TICKER ══ -->
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
-    <span>Cảng HAROPA · cửa ngõ vào Pháp và châu Âu</span><span>Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</span><span>50 năm quan hệ ngoại giao Việt Nam – Thái Lan</span><span>Chợ Tết HAWEE · Dạo trực tuyến, chốt trực tiếp</span><span>GESO × THACO AGRI · số hoá trang trại xuất khẩu</span><span>An khang · Thịnh vượng · Buôn may · Bán đắt · Lộc phát</span>
-    <span>Cảng HAROPA · cửa ngõ vào Pháp và châu Âu</span><span>Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</span><span>50 năm quan hệ ngoại giao Việt Nam – Thái Lan</span><span>Chợ Tết HAWEE · Dạo trực tuyến, chốt trực tiếp</span><span>GESO × THACO AGRI · số hoá trang trại xuất khẩu</span><span>An khang · Thịnh vượng · Buôn may · Bán đắt · Lộc phát</span>
+    <span>Cảng HAROPA · cửa ngõ vào Pháp và châu Âu</span><span>Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</span><span>50 năm quan hệ ngoại giao Việt Nam – Thái Lan</span><span>Chợ Tết HAWEE · Dạo trực tuyến, chốt trực tiếp</span><span>HAWEE × EWMD · hợp tác chiến lược 2027</span><span>GESO × THACO AGRI · số hoá trang trại xuất khẩu</span><span>An khang · Thịnh vượng · Buôn may · Bán đắt · Lộc phát</span>
+    <span>Cảng HAROPA · cửa ngõ vào Pháp và châu Âu</span><span>Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</span><span>50 năm quan hệ ngoại giao Việt Nam – Thái Lan</span><span>Chợ Tết HAWEE · Dạo trực tuyến, chốt trực tiếp</span><span>HAWEE × EWMD · hợp tác chiến lược 2027</span><span>GESO × THACO AGRI · số hoá trang trại xuất khẩu</span><span>An khang · Thịnh vượng · Buôn may · Bán đắt · Lộc phát</span>
   </div>
 </div>
 
@@ -367,9 +352,10 @@ section{position:relative}
     <nav class="toc">
       <a href="#haropa" class="rv"><span class="n">01</span><span class="t">HAROPA PORT – cửa ngõ vào Pháp và châu Âu</span><span class="c">Quốc tế · 09/12</span></a>
       <a href="#bulgaria" class="rv"><span class="n">02</span><span class="t">Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</span><span class="c">Quốc tế · 08/12</span></a>
-      <a href="#thai-lan" class="rv"><span class="n">03</span><span class="t">HAWEE mừng Quốc khánh Thái Lan</span><span class="c">Đối ngoại · 02/12</span></a>
-      <a href="#geso" class="rv"><span class="n">04</span><span class="t">GESO × THACO AGRI số hoá trang trại chuối</span><span class="c">Doanh nghiệp</span></a>
-      <a href="#cho-tet" class="rv feat"><span class="n">05</span><span class="t">Chợ Tết HAWEE – mời gửi sản phẩm Tết</span><span class="c">Nhá hàng</span></a>
+      <a href="#ewmd" class="rv"><span class="n">03</span><span class="t">HAWEE × EWMD ký Ý định thư hợp tác chiến lược</span><span class="c">Quốc tế · 30/11</span></a>
+      <a href="#thai-lan" class="rv"><span class="n">04</span><span class="t">HAWEE mừng Quốc khánh Thái Lan</span><span class="c">Đối ngoại · 02/12</span></a>
+      <a href="#geso" class="rv"><span class="n">05</span><span class="t">GESO × THACO AGRI số hoá trang trại chuối</span><span class="c">Doanh nghiệp</span></a>
+      <a href="#cho-tet" class="rv feat"><span class="n">06</span><span class="t">Chợ Tết HAWEE – mời gửi sản phẩm Tết</span><span class="c">Nhá hàng</span></a>
     </nav>
   </div>
 </section>
@@ -444,6 +430,29 @@ section{position:relative}
         <p style="margin-top:12px;font-size:12.5px;color:var(--ink-2)">Liên hệ: chị Thu Hằng (VIETRADE) · 0902 048 596 · hanghtt@vietrade.gov.vn</p>
       </div>
     </article>
+
+    <!-- 03 EWMD -->
+    <article class="brief" id="ewmd">
+      <div class="brief-fig rv">
+        <div class="brief-media wide32">
+          <span class="tag">Ký kết</span>
+          <img src="../media/thang-12-2026/hawee-ewmd.jpg" alt="Lễ ký Ý định thư hợp tác chiến lược HAWEE và EWMD tại HAWEE SheConnects 2026" loading="lazy" width="1400" height="934">
+        </div>
+      </div>
+      <div class="rv">
+        <div class="news-num">03 · Châu Âu</div>
+        <h3>HAWEE và EWMD ký Ý định thư hợp tác chiến lược 2027</h3>
+        <div class="chips tight"><span class="chip k">Nữ lãnh đạo</span><span class="chip k">Mạng lưới châu Âu</span><span class="chip k">Kết nối doanh nghiệp (B2B)</span></div>
+        <p class="lead">30/11 tại HAWEE SheConnects 2026, chị Trịnh Thị Tuyết Anh (HAWEE) và bà Véronique Porr (Ban điều hành EWMD) ký Ý định thư (Letter of Intent) – mở cầu nối dài hạn giữa hai cộng đồng nữ doanh nhân.</p>
+        <ul class="hl">
+          <li><b>Giao thương:</b> giới thiệu doanh nghiệp giữa hội viên hai bên</li>
+          <li><b>Cố vấn chéo (cross-mentoring):</b> thí điểm HAWEE – EWMD trong năm 2027</li>
+          <li><b>Sự kiện:</b> đồng hành tại Hội nghị Quốc tế EWMD 2027 ở Nantes (Pháp)</li>
+        </ul>
+        <div class="chips tight"><span class="chip">+ Hội thảo trực tuyến (webinar)</span><span class="chip">+ Truyền thông chung</span></div>
+        <p style="font-size:13px;color:var(--ink-2)">Kế hoạch hành động chi tiết 2027 sẽ được gửi tới hội viên hai tổ chức.</p>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -466,7 +475,7 @@ section{position:relative}
         <div class="stamp" aria-label="50 năm quan hệ ngoại giao Việt Nam – Thái Lan"><b>50</b><span>năm<br>Việt Nam<br>Thái Lan</span></div>
       </div>
       <div class="rv">
-        <div class="news-num">03 · Đối ngoại</div>
+        <div class="news-num">04 · Đối ngoại</div>
         <h3>HAWEE mừng Quốc khánh Thái Lan, dấu mốc 50 năm quan hệ ngoại giao</h3>
         <div class="chips tight"><span class="chip k">Đối ngoại</span><span class="chip k">Việt Nam – Thái Lan 1976 – 2026</span><span class="chip">Kết nối hiệp hội</span></div>
         <p class="lead">Tối 02/12 tại Mai House Saigon, chị Trịnh Thị Tuyết Anh – Phó Chủ tịch, Trưởng Ban Đối ngoại – đại diện HAWEE dự lễ do Tổng Lãnh sự quán Thái Lan tổ chức.</p>
@@ -486,7 +495,7 @@ section{position:relative}
         </div>
       </div>
       <div class="rv">
-        <div class="news-num">04 · Chuyển đổi số</div>
+        <div class="news-num">05 · Chuyển đổi số</div>
         <h3>GESO số hoá trang trại chuối THACO AGRI cho hợp đồng 10 năm với Fresh Del Monte</h3>
         <div class="chips tight"><span class="chip k">Nông nghiệp xuất khẩu</span><span class="chip k">Chuyển đổi số</span><span class="chip k">Quản trị nguồn lực (ERP)</span></div>
         <p class="lead">GESO ERP FARM đồng hành cùng THACO AGRI quản trị vùng chuối xuất khẩu bằng dữ liệu – từ lô trồng, ngày công tới từng bao vật tư.</p>
@@ -510,10 +519,10 @@ section{position:relative}
   <div class="wrap">
     <div class="fair-hero">
       <div class="rv">
-        <div class="badge-soon">Nhá hàng · Dự kiến khai hội mùa Tết</div>
+        <div class="badge-soon">Nhá hàng · Sắp khai chợ</div>
         <h2 class="fair-title">Chợ Tết HAWEE<span>Dạo trực tuyến – Chốt trực tiếp</span></h2>
-        <p class="fair-lead">Khu chợ Tết trên điện thoại: khách dạo gian hội viên, gửi yêu cầu mua hoặc báo giá – doanh nghiệp gọi lại, chốt đơn trực tiếp.</p>
-        <p>Mở bằng đường dẫn hoặc mã QR · Không cần tải ứng dụng · Không thanh toán trên web</p>
+        <p class="fair-lead">Tết này, HAWEE mở một phiên chợ ngay trên điện thoại. Khách ghé gian, hỏi giá, đặt hàng – chị em hội viên gọi lại và chốt đơn trực tiếp.</p>
+        <p>Không cần cài ứng dụng, chỉ cần một đường link.</p>
         <div class="actions" style="margin-top:24px">
           <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSc4LP_-RWHqcotldxXtAVwbpnrq5HLM1qBUvxV2KRovqNs1ig/viewform?usp=dialog" target="_blank" rel="noopener"><svg><use href="#i-arrow"/></svg>Đăng ký gian hàng Tết</a>
         </div>
@@ -524,54 +533,24 @@ section{position:relative}
       </figure>
     </div>
 
-    <div class="stats rv">
-      <div class="stat"><b>100</b><span>gian hàng hội viên khi mở cửa</span></div>
-            <div class="stat"><b>0đ</b><span>phí mở gian trong mùa đầu tiên</span></div>
-      <div class="stat"><b>24 giờ</b><span>mục tiêu gọi lại mỗi yêu cầu của khách</span></div>
+    <h3 class="sub-h rv">Mở gian ở Chợ Tết, bạn được gì?</h3>
+    <div class="perk4">
+      <div class="pk rv"><span class="pk-n">01</span><b>Mở gian miễn phí</b><p>Mùa Tết đầu tiên, hội viên không mất phí.</p></div>
+      <div class="pk rv"><span class="pk-n">02</span><b>Khách tự tìm đến</b><p>Khách để lại tên, số lượng, ngân sách – bạn nhận email ngay để gọi lại.</p></div>
+      <div class="pk rv"><span class="pk-n">03</span><b>Cả hội cùng kéo khách</b><p>HAWEE giới thiệu gian của bạn trên bản tin và email mỗi tuần.</p></div>
+      <div class="pk rv"><span class="pk-n">04</span><b>Biết khách cần gì</b><p>Xem lượt ghé gian và món được hỏi nhiều nhất.</p></div>
     </div>
 
-    <h3 class="sub-h rv">Từ chợ Tết quen thuộc tới trải nghiệm trên màn hình</h3>
-    <p class="sub-p rv">Giữ nguyên nếp đi chợ Tết, thêm những tiện ích giúp gian hàng nhận được yêu cầu thật.</p>
-    <div class="journey">
-      <div class="jr rv"><div class="from">Cổng chợ</div><div class="to">Cổng chào gọi tên</div><div class="gain">Mỗi khách được chào bằng tên riêng và gợi ý 5 gian hợp nhu cầu.</div></div>
-      <div class="jr rv"><div class="from">Dãy phố hàng</div><div class="to">Phố hàng theo ngành</div><div class="gain">Dễ tìm đúng thứ cần, vẫn tự do ghé mọi gian.</div></div>
-      <div class="jr rv"><div class="from">Sạp hàng</div><div class="to">Trang gian hội viên</div><div class="gain">Câu chuyện thương hiệu, 3 sản phẩm nổi bật, giá, tình trạng hàng.</div></div>
-      <div class="jr rv"><div class="from">Hỏi giá, gửi đơn</div><div class="to">Tư vấn và báo giá</div><div class="gain">Khách lẻ hay doanh nghiệp đều gửi được số lượng, ngân sách, thời điểm.</div></div>
-      <div class="jr rv"><div class="from">Hái lộc đầu xuân</div><div class="to">Tích lộc, hộ chiếu chợ Xuân</div><div class="gain">Ghé gian, gửi yêu cầu để tích lộc – mọi bao lì xì cùng giá trị.</div></div>
-      <div class="jr rv"><div class="from">Tin chợ truyền tai</div><div class="to">Bảng tin, email tuần</div><div class="gain">Mỗi thứ Hai: sản phẩm mới, ưu đãi mới, gian nổi bật xoay vòng.</div></div>
-    </div>
-
-    <div class="join" id="dang-ky-gian">
-      <div class="join-card rv">
-        <h4>Mời doanh nghiệp hội viên gửi sản phẩm Tết</h4>
-        <p class="sub">Mùa Tết chỉ dồn vào vài tuần – gửi thông tin càng sớm, gian của bạn càng sớm đón khách. Cả cộng đồng HAWEE cùng mời khách ghé chợ.</p>
-        <ul class="perks">
-          <li><svg><use href="#i-check"/></svg><span><b>Miễn phí mở gian</b> trong mùa đầu tiên.</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Nhận yêu cầu thật</b> có tên, nhu cầu, số lượng và ngân sách – email báo ngay khi có khách.</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Số liệu riêng</b> của gian: lượt ghé, lượt quan tâm từng sản phẩm.</span></li>
-          <li><svg><use href="#i-check"/></svg><span><b>Được giới thiệu</b> trên bản tin, email tuần và vị trí gian nổi bật xoay vòng.</span></li>
-        </ul>
-        <div class="agenda-title" style="margin-bottom:10px">Thông tin cần chuẩn bị</div>
-        <div class="kit">
-          <div><b>Câu chuyện thương hiệu</b>Vài dòng về doanh nghiệp và người sáng lập</div>
-          <div><b>3 sản phẩm nổi bật</b>Ảnh, giá từ, tình trạng hàng</div>
-          <div><b>Ưu đãi riêng</b>Dành cho khách hội chợ, ghi rõ hạn dùng</div>
-          <div><b>Một đầu mối</b>Nhận yêu cầu và gọi lại trong 24 giờ</div>
-        </div>
-        <div class="actions" id="fair-cta">
-          <a class="btn btn-red" href="https://docs.google.com/forms/d/e/1FAIpQLSc4LP_-RWHqcotldxXtAVwbpnrq5HLM1qBUvxV2KRovqNs1ig/viewform?usp=dialog" target="_blank" rel="noopener"><svg><use href="#i-arrow"/></svg>Đăng ký gian hàng Tết</a>
-          <a class="btn btn-ghost" href="tel:+84919479955"><svg><use href="#i-phone"/></svg>Hotline 091 947 99 55</a>
-        </div>
+    <div class="cta-band rv" id="dang-ky-gian">
+      <div>
+        <h4>Gửi sản phẩm Tết sớm – lên gian sớm</h4>
+        <p>Chỉ cần: vài dòng giới thiệu, 3 sản phẩm kèm ảnh và giá, một ưu đãi Tết, một người nghe máy. Gói Toả Sáng và Lan Toả được chọn vị trí trước.</p>
       </div>
-      <aside class="prio rv">
-        <h5>Gửi sớm – lên gian sớm</h5>
-        <div class="row"><div class="when">Ngay</div><div class="who"><b><a href="https://docs.google.com/forms/d/e/1FAIpQLSc4LP_-RWHqcotldxXtAVwbpnrq5HLM1qBUvxV2KRovqNs1ig/viewform?usp=dialog" target="_blank" rel="noopener" style="text-decoration:underline">Điền form đăng ký gian</a></b>Gian nào đủ nội dung sẽ được dựng và giới thiệu trước.</div></div>
-        <div class="row"><div class="when">Ưu tiên</div><div class="who"><b>Gói Toả Sáng &amp; Lan Toả</b>Được giữ chỗ và chọn vị trí trong phố trước.</div></div>
-        <div class="row"><div class="when">Còn lại</div><div class="who"><b>Các gói hội viên khác</b>Đăng ký trước, nhận gian trước – theo thứ tự gửi đủ thông tin.</div></div>
-        <small>Chương trình dự kiến – thông tin chi tiết sẽ được Ban Giao Thương cập nhật tới hội viên.</small>
-      </aside>
+      <div class="actions">
+        <a class="btn btn-red" href="https://docs.google.com/forms/d/e/1FAIpQLSc4LP_-RWHqcotldxXtAVwbpnrq5HLM1qBUvxV2KRovqNs1ig/viewform?usp=dialog" target="_blank" rel="noopener"><svg><use href="#i-arrow"/></svg>Đăng ký gian hàng Tết</a>
+        <a class="btn btn-ghost" href="tel:+84919479955"><svg><use href="#i-phone"/></svg>091 947 99 55</a>
+      </div>
     </div>
-    <p class="fine rv">Chợ Tết HAWEE là nơi gặp gỡ và kết nối mua bán – không phải sàn thương mại điện tử hay trò chơi trúng thưởng.</p>
   </div>
 </section>
 
@@ -580,7 +559,8 @@ section{position:relative}
   <div class="wrap">
     <div class="rv">
       <div class="kicker" style="justify-content:center"><i></i>Hái lộc đầu xuân</div>
-      <h2 class="sec-title" style="margin-bottom:28px">Chọn một bao, nhận lộc giao thương</h2>
+      <h2 class="sec-title" style="margin-bottom:10px">Xuân sang hái lộc đầu cành</h2>
+      <p class="loc-verse">Mỗi người một bao thôi nhé<br>Chọn bao nào cũng chẳng chê lộc nào</p>
     </div>
     <div class="branch" aria-hidden="true">
       <svg viewBox="0 0 900 96" preserveAspectRatio="none" fill="none">
@@ -592,7 +572,7 @@ section{position:relative}
       </svg>
     </div>
     <div class="envs" id="envs"></div>
-    <p class="loc-hint rv">Chạm vào bao lì xì để mở lộc · Ở Chợ Tết HAWEE, ghé 3 gian là được hái thêm một bao.</p>
+    <p class="loc-hint" id="loc-hint" aria-live="polite">Chạm vào một bao để mở lộc – mỗi thiết bị chỉ được hái một lần.</p>
   </div>
 </section>
 
@@ -634,20 +614,36 @@ section{position:relative}
   window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
   var wishes=[
-    ['Đơn hàng đầy kho,<br>đối tác bốn phương','Lộc bán hàng'],
-    ['Mở cõi thị trường,<br>vươn xa châu Âu','Lộc xuất khẩu'],
-    ['Hợp đồng như ý,<br>khách quý tìm về','Lộc kết nối'],
-    ['Vốn xoay vòng đều,<br>lộc về quanh năm','Lộc tài chính'],
-    ['Thương hiệu toả sáng,<br>kết nối lan toả','Lộc thương hiệu'],
-    ['An khang thịnh vượng,<br>buôn may bán đắt','Lộc đầu xuân']
+    ['Xuân về hàng đắt như tôm<br>Đơn về tới tấp sớm hôm rộn ràng','Lộc bán hàng'],
+    ['Thuyền buôn vượt sóng ra khơi<br>Châu Âu châu Á muôn nơi đón chào','Lộc xuất khẩu'],
+    ['Bạn hàng gần lại xa thêm<br>Hợp đồng ký chắc êm đềm quanh năm','Lộc kết nối'],
+    ['Vốn xoay như nước sông dài<br>Lời về như lộc mai cài đầu xuân','Lộc tài chính'],
+    ['Chị em chung một mái nhà<br>Cùng nhau buôn bán thuận hoà đầu xuân','Lộc đồng hành'],
+    ['An khang thịnh vượng cả nhà<br>Buôn may bán đắt lộc hoa đầy cành','Lộc đầu xuân']
   ];
-  var box=document.getElementById('envs');
+  var KEY='hawee-hai-loc-2027',picked=null;
+  try{var v=localStorage.getItem(KEY);if(v!==null&&wishes[+v])picked=+v;}catch(e){}
+  var box=document.getElementById('envs'),hint=document.getElementById('loc-hint'),envs=[];
+  function lock(idx,fresh){
+    envs.forEach(function(d,i){
+      if(i===idx){d.classList.add('open');}
+      else{d.classList.add('dim');}
+      d.querySelector('button').setAttribute('aria-disabled','true');
+    });
+    hint.textContent=fresh?'Lộc đã về tay – hẹn gặp bạn ở Chợ Tết HAWEE!':'Bạn đã hái lộc rồi – mỗi thiết bị chỉ một bao thôi nhé.';
+  }
   wishes.forEach(function(w,i){
     var d=document.createElement('div');d.className='env';
-    d.innerHTML='<div class="env-in"><div class="face front"><div class="seal">福</div><div class="lb">Lộc '+(i+1)+'</div></div><div class="face back"><div>'+w[0]+'<small>'+w[1]+'</small></div></div></div><button aria-label="Mở bao lì xì số '+(i+1)+'"></button>';
-    d.querySelector('button').addEventListener('click',function(){d.classList.toggle('open');});
-    box.appendChild(d);
+    d.innerHTML='<div class="env-in"><div class="face front"><div class="seal">福</div><div class="lb">Lộc '+(i+1)+'</div></div><div class="face back"><div><span>'+w[0].split('<br>').join('</span><span>')+'</span><small>'+w[1]+'</small></div></div></div><button aria-label="Mở bao lì xì số '+(i+1)+'"></button>';
+    d.querySelector('button').addEventListener('click',function(){
+      if(picked!==null)return;
+      picked=i;
+      try{localStorage.setItem(KEY,String(i));}catch(e){}
+      lock(i,true);
+    });
+    box.appendChild(d);envs.push(d);
   });
+  if(picked!==null)lock(picked,false);
 })();
 </script>
 
