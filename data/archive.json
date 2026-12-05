@@ -2,10 +2,21 @@
   "meta": {
     "title": "Bản Tin Giao Thương HAWEE",
     "description": "Thư viện lưu trữ các số Bản Tin Giao Thương hằng tháng của HAWEE",
-    "last_synced_at": "2026-11-11T14:59:28.114Z",
+    "last_synced_at": "2026-12-05T10:15:00.000+07:00",
     "last_sync_status": "ok"
   },
   "issues": [
+    {
+      "id": "thang-12-2026",
+      "period": "Tháng 12/2026",
+      "period_sort": "2026-12",
+      "source": "html",
+      "canva_design_id": null,
+      "canva_view_url": null,
+      "link_url": "archive/thang-12-2026.html",
+      "cover_image": "media/archive/thang-12-2026-cover.jpg",
+      "published_at": "2026-12-05"
+    },
     {
       "id": "thang-11-2026",
       "period": "Tháng 11/2026",
