@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Bản Tin Giao Thương HAWEE · Tháng 12/2026</title>
-<meta name="description" content="Bản Tin Giao Thương HAWEE tháng 12/2026: HAROPA PORT – cửa ngõ vào Pháp và châu Âu, Diễn đàn Doanh nghiệp Việt Nam – Bulgaria, 50 năm quan hệ Việt Nam – Thái Lan và Chợ Tết HAWEE trực tuyến.">
+<meta name="description" content="Bản Tin Giao Thương HAWEE tháng 12/2026: cơ hội kết nối thị trường quốc tế, tin hội và doanh nghiệp hội viên, Chợ Tết HAWEE trực tuyến.">
 <meta property="og:title" content="Bản Tin Giao Thương HAWEE · Tháng 12/2026 — Mở lộc giao thương, đón xuân Đinh Mùi">
-<meta property="og:description" content="Hai cơ hội kết nối châu Âu, dấu mốc 50 năm Việt Nam – Thái Lan và lời mời mở gian tại Chợ Tết HAWEE trực tuyến.">
+<meta property="og:description" content="Cơ hội kết nối thị trường quốc tế, tin hội và doanh nghiệp hội viên, cùng lời mời mở gian tại Chợ Tết HAWEE trực tuyến.">
 <meta property="og:image" content="https://giaothuong.hawee.vn/media/thang-12-2026/cho-tet-p1.jpg">
 <meta property="og:type" content="article">
 <meta name="theme-color" content="#5A0717">
@@ -91,9 +91,7 @@ section{position:relative}
 .paper-pattern{background-color:var(--paper);background-image:radial-gradient(rgba(179,18,43,.07) 1px,transparent 1.2px);background-size:22px 22px}
 
 /* ══ TOC ══ */
-.toc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-@media(max-width:960px){.toc{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:520px){.toc{grid-template-columns:1fr}}
+.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
 .toc a{position:relative;display:flex;flex-direction:column;gap:10px;padding:22px 20px 20px;border-radius:var(--radius);background:linear-gradient(160deg,var(--red-2),var(--lacquer));color:#FFF3DA;overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;min-height:170px}
 .toc a::before{content:"";position:absolute;top:-38px;left:50%;width:150%;height:76px;transform:translateX(-50%);border-radius:0 0 50% 50%;background:rgba(0,0,0,.14);border-bottom:2px solid rgba(242,193,78,.55)}
 .toc a:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(90,7,23,.25)}
@@ -112,7 +110,6 @@ section{position:relative}
 .news-media .tag{position:absolute;top:14px;left:14px;padding:6px 12px;border-radius:100px;background:rgba(90,7,23,.88);color:#FFE9B8;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 .news-media.sticky{position:sticky;top:76px}
 @media(max-width:900px){.news-media.sticky{position:relative;top:0}}
-.dom .news{display:block}
 .news-num{font-family:'Playfair Display',serif;font-weight:800;font-size:15px;color:var(--gold-dk);letter-spacing:.06em}
 .news h3{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:clamp(25px,3vw,36px);line-height:1.15;color:var(--lacquer);margin:8px 0 16px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
@@ -152,24 +149,47 @@ section{position:relative}
 .news.wide .news-media img{height:100%;object-fit:cover}
 .news.wide .body-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px}
 @media(max-width:900px){.news.wide .body-grid{grid-template-columns:1fr;gap:8px}}
-.sector{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0 20px}
-@media(max-width:420px){.sector{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.sector div{background:linear-gradient(160deg,#173A6A,#0F2547);color:#F5E3B5;border-radius:12px;padding:12px 10px;text-align:center;font-size:12px;font-weight:600;line-height:1.35;border:1px solid rgba(242,193,78,.35)}
-.sector b{display:block;font-size:18px;margin-bottom:4px}
 
 /* domestic */
 .dom-sec{background:linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%)}
-.dom{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:44px;align-items:center}
-@media(max-width:900px){.dom{grid-template-columns:1fr;gap:28px}}
-.dom figure{position:relative}
-.dom figure .news-media{aspect-ratio:4/3}
-.dom figure .news-media img{height:100%;object-fit:cover}
-.dom figcaption{margin-top:10px;font-size:12.5px;color:var(--ink-2);font-style:italic}
 .stamp{position:absolute;right:-14px;bottom:-22px;width:132px;height:132px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE9A8,var(--gold) 55%,var(--gold-2));color:var(--lacquer);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 16px 40px rgba(154,106,18,.35),inset 0 0 0 6px rgba(255,255,255,.35);transform:rotate(-8deg)}
 .stamp b{font-family:'Playfair Display',serif;font-size:44px;line-height:1}
 .stamp span{font-size:9.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;line-height:1.3;margin-top:2px}
 @media(max-width:600px){.stamp{right:8px;bottom:-18px;width:104px;height:104px}.stamp b{font-size:34px}}
-.quote{border-left:3px solid var(--mg);padding:4px 0 4px 18px;margin:18px 0;font-family:'Playfair Display',serif;font-style:italic;font-size:19px;line-height:1.45;color:var(--mg-dk)}
+
+
+/* ══ BRIEF (tin ngắn) ══ */
+.brief{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:40px;align-items:start;padding:40px 0;border-top:1px solid var(--line)}
+.brief.first{border-top:0;padding-top:8px}
+.brief.flip{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}
+.brief.flip .brief-fig{order:2}
+@media(max-width:860px){.brief,.brief.flip{grid-template-columns:1fr;gap:22px;padding:32px 0}.brief.flip .brief-fig{order:0}}
+.brief-fig{position:relative}
+.brief-media{position:relative;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);background:var(--paper-2);aspect-ratio:4/5}
+.brief-media img{width:100%;height:100%;object-fit:cover}
+.brief-media.top img{object-position:top}
+.brief-media.land{aspect-ratio:1376/768}
+.brief-media.sq{aspect-ratio:1/1}
+.brief-media.photo{aspect-ratio:4/3}
+.brief-media .tag{position:absolute;top:12px;left:12px;padding:6px 12px;border-radius:100px;background:rgba(90,7,23,.88);color:#FFE9B8;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.brief-fig .stamp{right:-12px;bottom:-16px;width:108px;height:108px}
+@media(max-width:600px){.brief-fig .stamp{right:8px;bottom:-14px;width:92px;height:92px}.brief-fig .stamp b{font-size:30px}}
+.brief-fig .stamp b{font-size:36px}
+.brief h3{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:clamp(23px,2.6vw,31px);line-height:1.18;color:var(--lacquer);margin:6px 0 14px}
+.brief .lead{font-size:15.5px;font-weight:500;color:var(--ink);margin:0 0 16px}
+.hl{display:grid;gap:8px;margin:0 0 18px}
+.hl li{list-style:none;position:relative;padding-left:22px;font-size:14.5px;color:var(--ink-2);line-height:1.5}
+.hl li::before{content:"✦";position:absolute;left:0;top:0;color:var(--gold-2);font-size:13px}
+.hl b{color:var(--ink)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 18px}
+.nums div{background:#FFFBF4;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.nums b{display:block;font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(20px,2.4vw,26px);line-height:1.1;color:var(--red)}
+.nums span{display:block;margin-top:4px;font-size:12px;color:var(--ink-2);line-height:1.4}
+@media(max-width:480px){.nums{grid-template-columns:1fr}}
+.facts.row3{grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 18px}
+@media(max-width:640px){.facts.row3{grid-template-columns:1fr}}
+.facts.row3 .fact .v{font-size:13.5px}
+.chips.tight{margin-bottom:16px}
 
 /* ══ CHỢ TẾT ══ */
 .fair{position:relative;color:#FFF3DA;overflow:hidden;isolation:isolate;
@@ -195,27 +215,14 @@ section{position:relative}
 .fair-shot img{width:100%;height:auto}
 .fair-shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 16px 12px;background:linear-gradient(180deg,transparent,rgba(58,4,16,.85));font-size:11.5px;color:#FFE9B8}
 
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:64px}
-@media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:64px}
+@media(max-width:620px){.stats{grid-template-columns:1fr}}
 .stat{padding:20px 18px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(242,193,78,.28)}
 .stat b{display:block;font-family:'Playfair Display',serif;font-size:clamp(28px,3.6vw,40px);line-height:1;color:var(--gold)}
 .stat span{display:block;margin-top:8px;font-size:13px;color:rgba(255,243,218,.82);line-height:1.45}
 
 .sub-h{font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(22px,2.6vw,30px);margin-bottom:8px;color:#FFF3DA}
 .sub-p{font-size:14.5px;color:rgba(255,243,218,.72);margin-bottom:26px;max-width:640px}
-
-.streets{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-bottom:64px}
-@media(max-width:980px){.streets{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:560px){.streets{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.street{position:relative;border-radius:18px 18px 14px 14px;padding:0 0 16px;background:#FFF7EC;color:var(--ink);overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.25);transition:transform .25s}
-.street:hover{transform:translateY(-5px) rotate(-.6deg)}
-.street .roof{height:54px;background:var(--c);position:relative;display:flex;align-items:center;justify-content:center}
-.street .roof::after{content:"";position:absolute;left:0;right:0;bottom:-9px;height:18px;background:radial-gradient(circle at 9px 0,var(--c) 8.5px,transparent 9px) 0 0/18px 18px repeat-x}
-.street .roof svg{width:28px;height:28px;color:#FFF3DA}
-.street .nm{padding:20px 14px 0;font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
-.street .bless{padding:2px 14px 0;font-family:'Playfair Display',serif;font-weight:800;font-size:21px;line-height:1.15;color:var(--lacquer)}
-.street .what{padding:8px 14px 0;font-size:13px;color:var(--ink-2);line-height:1.45}
-@media(max-width:560px){.street:last-child{grid-column:1/-1}}
 
 .journey{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:64px}
 @media(max-width:820px){.journey{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -329,7 +336,7 @@ section{position:relative}
     <img class="hero-logo" src="../img/hawee-logo-white.png" alt="HAWEE — Hội Nữ Doanh Nhân TP.HCM">
     <div class="hero-eyebrow">Bản Tin Giao Thương · Số Tháng 12/2026</div>
     <h1>Mở lộc giao thương,<br><em>đón xuân Đinh Mùi</em></h1>
-    <p class="hero-sub">Hai cơ hội kết nối thị trường châu Âu, một dấu mốc 50 năm hữu nghị Việt Nam – Thái Lan, và lời mời mở gian tại Chợ Tết HAWEE trực tuyến.</p>
+    <p class="hero-sub">Cơ hội kết nối thị trường quốc tế, tin hội và doanh nghiệp hội viên, cùng lời mời mở gian tại Chợ Tết HAWEE trực tuyến.</p>
     <div class="hero-meta">
       <span class="hero-pill">09/12 · HAROPA PORT</span>
       <span class="hero-pill">08/12 · Việt Nam – Bulgaria</span>
@@ -342,34 +349,35 @@ section{position:relative}
 <!-- ══ TICKER ══ -->
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
-    <span>Cảng HAROPA · cửa ngõ vào Pháp và châu Âu</span><span>Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</span><span>50 năm quan hệ ngoại giao Việt Nam – Thái Lan</span><span>Chợ Tết HAWEE · Dạo trực tuyến, chốt trực tiếp</span><span>100 gian hàng · 5 phố Tết</span><span>An khang · Thịnh vượng · Buôn may · Bán đắt · Lộc phát</span>
-    <span>Cảng HAROPA · cửa ngõ vào Pháp và châu Âu</span><span>Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</span><span>50 năm quan hệ ngoại giao Việt Nam – Thái Lan</span><span>Chợ Tết HAWEE · Dạo trực tuyến, chốt trực tiếp</span><span>100 gian hàng · 5 phố Tết</span><span>An khang · Thịnh vượng · Buôn may · Bán đắt · Lộc phát</span>
+    <span>Cảng HAROPA · cửa ngõ vào Pháp và châu Âu</span><span>Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</span><span>50 năm quan hệ ngoại giao Việt Nam – Thái Lan</span><span>Chợ Tết HAWEE · Dạo trực tuyến, chốt trực tiếp</span><span>GESO × THACO AGRI · số hoá trang trại xuất khẩu</span><span>An khang · Thịnh vượng · Buôn may · Bán đắt · Lộc phát</span>
+    <span>Cảng HAROPA · cửa ngõ vào Pháp và châu Âu</span><span>Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</span><span>50 năm quan hệ ngoại giao Việt Nam – Thái Lan</span><span>Chợ Tết HAWEE · Dạo trực tuyến, chốt trực tiếp</span><span>GESO × THACO AGRI · số hoá trang trại xuất khẩu</span><span>An khang · Thịnh vượng · Buôn may · Bán đắt · Lộc phát</span>
   </div>
 </div>
 
 <!-- ══ TOC ══ -->
-<section class="sec paper-pattern" id="muc-luc" style="padding-bottom:56px">
+<section class="sec paper-pattern" id="muc-luc" style="padding-bottom:48px">
   <div class="wrap">
     <div class="sec-head rv">
       <div>
         <div class="kicker"><i></i>Trong số này</div>
-        <h2 class="sec-title">Bốn tin, một mùa xuân</h2>
+        <h2 class="sec-title">Điểm tin tháng 12</h2>
       </div>
-      <p class="sec-note">Ban Giao Thương HAWEE chọn lọc các cơ hội kết nối thị trường, hoạt động đối ngoại và chương trình hội viên nổi bật trong tháng.</p>
+      <p class="sec-note">Cơ hội kết nối thị trường, hoạt động đối ngoại và tin doanh nghiệp hội viên – Ban Giao Thương HAWEE chọn lọc.</p>
     </div>
     <nav class="toc">
       <a href="#haropa" class="rv"><span class="n">01</span><span class="t">HAROPA PORT – cửa ngõ vào Pháp và châu Âu</span><span class="c">Quốc tế · 09/12</span></a>
       <a href="#bulgaria" class="rv"><span class="n">02</span><span class="t">Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</span><span class="c">Quốc tế · 08/12</span></a>
-      <a href="#thai-lan" class="rv"><span class="n">03</span><span class="t">HAWEE mừng Quốc khánh Vương quốc Thái Lan</span><span class="c">Trong nước · 02/12</span></a>
-      <a href="#cho-tet" class="rv feat"><span class="n">04</span><span class="t">Chợ Tết HAWEE trực tuyến – mời doanh nghiệp gửi sản phẩm Tết</span><span class="c">Nhá hàng · Sắp khai hội</span></a>
+      <a href="#thai-lan" class="rv"><span class="n">03</span><span class="t">HAWEE mừng Quốc khánh Thái Lan</span><span class="c">Đối ngoại · 02/12</span></a>
+      <a href="#geso" class="rv"><span class="n">04</span><span class="t">GESO × THACO AGRI số hoá trang trại chuối</span><span class="c">Doanh nghiệp</span></a>
+      <a href="#cho-tet" class="rv feat"><span class="n">05</span><span class="t">Chợ Tết HAWEE – mời gửi sản phẩm Tết</span><span class="c">Nhá hàng</span></a>
     </nav>
   </div>
 </section>
 
 <!-- ══ TIN QUỐC TẾ ══ -->
-<section class="sec paper-pattern" style="padding-top:32px">
+<section class="sec paper-pattern" style="padding-top:24px">
   <div class="wrap">
-    <div class="sec-head rv">
+    <div class="sec-head rv" style="margin-bottom:12px">
       <div>
         <div class="kicker"><i></i>Tin quốc tế</div>
         <h2 class="sec-title">Vươn ra biển lớn</h2>
@@ -377,83 +385,63 @@ section{position:relative}
     </div>
 
     <!-- 01 HAROPA -->
-    <article class="news split" id="haropa">
-      <div class="news-media sticky rv">
-        <span class="tag">Thư mời</span>
-        <img src="../media/thang-12-2026/haropa-port.jpg" alt="Thư mời sự kiện HAROPA PORT – Gateway to France and Europe, ngày 9/12/2026 tại Tổng Lãnh sự quán Pháp, TP.HCM" loading="lazy" width="1100" height="1650">
+    <article class="brief first" id="haropa">
+      <div class="brief-fig rv">
+        <a class="brief-media top" href="../media/thang-12-2026/haropa-port.jpg" target="_blank" rel="noopener">
+          <span class="tag">Thư mời</span>
+          <img src="../media/thang-12-2026/haropa-port.jpg" alt="Thư mời HAROPA PORT – Gateway to France and Europe, 09/12/2026" loading="lazy" width="1100" height="1650">
+        </a>
       </div>
       <div class="rv">
         <div class="news-num">01 · Pháp</div>
-        <h3>HAROPA PORT – cửa ngõ vào Pháp và châu Âu gặp gỡ doanh nghiệp Việt</h3>
-        <div class="chips">
-          <span class="chip k">Cảng biển</span><span class="chip k">Hậu cần đa phương thức (Logistics)</span><span class="chip k">Thị trường Pháp &amp; châu Âu</span><span class="chip">Business France</span><span class="chip">Le Havre · Rouen · Paris</span>
-        </div>
-        <p class="lead">Business France, cơ quan xúc tiến thương mại và đầu tư quốc gia của Pháp, giới thiệu HAROPA PORT – tổ hợp cảng biển hàng đầu nước Pháp – tới cộng đồng doanh nghiệp Việt Nam.</p>
-        <p>HAROPA PORT hợp nhất ba cảng Le Havre, Rouen và Paris trên lưu vực sông Seine, thuộc nhóm 4 cảng lớn nhất Tây – Bắc Âu. Mạng lưới vận tải biển rộng cùng hạ tầng hậu cần đa phương thức giúp hàng hoá đi thẳng vào vùng đô thị Paris và thung lũng sông Seine – một trong những trung tâm công nghiệp và tiêu dùng lớn nhất châu Âu.</p>
-        <p>Đoàn công tác cấp cao của HAROPA PORT làm việc tại Hà Nội và TP.HCM từ 7 đến 10/12/2026. Trong khuôn khổ chuyến đi, buổi toạ đàm giới thiệu năng lực cảng và cơ hội hợp tác sẽ diễn ra tại Dinh thự Tổng Lãnh sự quán Pháp, với sự hiện diện của Ngài Tổng Lãnh sự Etienne Ranaivoson.</p>
-
-        <div class="facts">
-          <div class="fact"><div class="l">Thời gian</div><div class="v">Thứ Tư, 09/12/2026<small>Từ 9:00 sáng</small></div></div>
-          <div class="fact"><div class="l">Hình thức</div><div class="v">Theo thư mời<small>Số chỗ giới hạn</small></div></div>
-          <div class="fact wide"><div class="l">Địa điểm</div><div class="v">Tổng Lãnh sự quán Pháp tại TP.HCM<small>Cổng số 6 Lê Duẩn, phường Sài Gòn, TP.HCM</small></div></div>
-          <div class="fact wide"><div class="l">Đăng ký tham dự</div><div class="v">Chị Tôn Thiện Thanh Oanh – Business France<small>thanhoanh.tonthien@businessfrance.fr · 0908 704 468</small></div></div>
-        </div>
-
-        <div class="agenda-title">Chương trình dự kiến</div>
-        <ul class="agenda">
-          <li><div class="h">9:30 – 9:40</div><div class="w">Phát biểu khai mạc</div><div class="s">Ngài Etienne Ranaivoson, Tổng Lãnh sự Pháp tại TP.HCM</div></li>
-          <li><div class="h">9:40 – 9:55</div><div class="w">Hải quan Pháp đồng hành cùng doanh nghiệp</div><div class="s">Ông Patrick Mihoub, Tuỳ viên Hải quan khu vực ASEAN (dự kiến)</div></li>
-          <li><div class="h">10:00 – 10:20</div><div class="w">HAROPA PORT – cửa ngõ vào Pháp và châu Âu</div><div class="s">Ông Benoît Rochet, Tổng Giám đốc · Ông Cédric Virciglio, Giám đốc Đối ngoại châu Âu và Quốc tế</div></li>
-          <li><div class="h">10:15 – 10:35</div><div class="w">Thảo luận cùng các hãng tàu</div><div class="s">Kinh nghiệm từ cảng Le Havre, cùng CMA-CGM, MSC, ONE (dự kiến)</div></li>
-          <li><div class="h">10:35 – 11:00</div><div class="w">Hỏi đáp</div></li>
-          <li><div class="h">Từ 11:00</div><div class="w">Giao lưu kết nối</div></li>
+        <h3>HAROPA PORT: cửa ngõ đưa hàng Việt vào Pháp và châu Âu</h3>
+        <div class="chips tight"><span class="chip k">Cảng biển</span><span class="chip k">Hậu cần (Logistics)</span><span class="chip k">Thị trường EU</span><span class="chip">Business France</span></div>
+        <p class="lead">Tổ hợp cảng Le Havre – Rouen – Paris, nhóm 4 cảng lớn nhất Tây – Bắc Âu, gặp gỡ doanh nghiệp Việt tại TP.HCM.</p>
+        <ul class="hl">
+          <li><b>Đi thẳng vào vùng Paris và thung lũng sông Seine</b> – trung tâm công nghiệp, tiêu dùng lớn của châu Âu</li>
+          <li><b>Diễn giả:</b> Tổng Lãnh sự Pháp Etienne Ranaivoson, lãnh đạo HAROPA PORT, Hải quan Pháp</li>
+          <li><b>Thảo luận cùng hãng tàu</b> CMA-CGM, MSC, ONE (dự kiến)</li>
         </ul>
-
+        <div class="facts row3">
+          <div class="fact"><div class="l">Thời gian</div><div class="v">9:00 · 09/12/2026</div></div>
+          <div class="fact"><div class="l">Địa điểm</div><div class="v">Tổng Lãnh sự quán Pháp<small>Cổng 6 Lê Duẩn, TP.HCM</small></div></div>
+          <div class="fact"><div class="l">Hình thức</div><div class="v">Theo thư mời</div></div>
+        </div>
         <div class="actions">
-          <a class="btn btn-red" href="mailto:thanhoanh.tonthien@businessfrance.fr?subject=%C4%90%C4%83ng%20k%C3%BD%20tham%20d%E1%BB%B1%20HAROPA%20PORT%20Business%20Event%2009%2F12%2F2026"><svg><use href="#i-mail"/></svg>Gửi email đăng ký</a>
+          <a class="btn btn-red" href="mailto:thanhoanh.tonthien@businessfrance.fr?subject=%C4%90%C4%83ng%20k%C3%BD%20tham%20d%E1%BB%B1%20HAROPA%20PORT%20Business%20Event%2009%2F12%2F2026"><svg><use href="#i-mail"/></svg>Đăng ký: chị Thanh Oanh</a>
           <a class="btn btn-ghost" href="tel:+84908704468"><svg><use href="#i-phone"/></svg>0908 704 468</a>
         </div>
       </div>
     </article>
 
     <!-- 02 BULGARIA -->
-    <article class="news wide" id="bulgaria">
-      <div class="news-media rv">
-        <span class="tag">Diễn đàn</span>
-        <img src="../media/thang-12-2026/vn-bulgaria-forum.jpg" alt="Diễn đàn Doanh nghiệp Việt Nam – Bulgaria, 14:00–17:30 ngày 08/12/2026, Khách sạn Majestic, TP.HCM" loading="lazy" width="1376" height="768">
+    <article class="brief flip" id="bulgaria">
+      <div class="brief-fig rv">
+        <div class="brief-media land">
+          <span class="tag">Diễn đàn</span>
+          <img src="../media/thang-12-2026/vn-bulgaria-forum.jpg" alt="Diễn đàn Doanh nghiệp Việt Nam – Bulgaria, 08/12/2026, Khách sạn Majestic" loading="lazy" width="1376" height="768">
+        </div>
       </div>
-      <div class="body-grid">
-        <div class="rv">
-          <div class="news-num">02 · Bulgaria</div>
-          <h3>Diễn đàn Doanh nghiệp Việt Nam – Bulgaria: 200 đại biểu, 6 ngành hàng trọng tâm</h3>
-          <div class="chips">
-            <span class="chip k">Đông Âu</span><span class="chip k">Kết nối doanh nghiệp (B2B)</span><span class="chip">VIETRADE</span><span class="chip">BSMEPA</span>
-          </div>
-          <p class="lead">Nhân Kỳ họp lần thứ 25 Uỷ ban liên Chính phủ Việt Nam – Bulgaria và chuyến thăm của Đoàn cấp cao Chính phủ Bulgaria do Phó Thủ tướng dẫn đầu, diễn đàn mở cửa đón doanh nghiệp tại TP.HCM.</p>
-          <p>Diễn đàn do Cục Xúc tiến thương mại (VIETRADE) phối hợp cùng Cơ quan Xúc tiến Doanh nghiệp Nhỏ và Vừa Bulgaria (BSMEPA) tổ chức, quy tụ khoảng 200 đại biểu từ các cơ quan và doanh nghiệp ngành trọng tâm. Đây là dịp gặp trực tiếp đối tác Bulgaria – cửa ngõ vào thị trường Đông Nam châu Âu và khối EU.</p>
-          <div class="sector" aria-label="Ngành hàng trọng tâm">
-            <div><b>🌾</b>Nông nghiệp &amp; thực phẩm</div>
-            <div><b>💊</b>Dược phẩm</div>
-            <div><b>💻</b>Công nghệ thông tin</div>
-            <div><b>⚙️</b>Cơ khí &amp; điện tử</div>
-            <div><b>💄</b>Mỹ phẩm</div>
-            <div><b>🛡️</b>Công nghiệp quốc phòng</div>
-          </div>
+      <div class="rv">
+        <div class="news-num">02 · Bulgaria</div>
+        <h3>Diễn đàn Doanh nghiệp Việt Nam – Bulgaria</h3>
+        <div class="chips tight"><span class="chip k">Đông Âu</span><span class="chip k">Kết nối doanh nghiệp (B2B)</span><span class="chip">VIETRADE × BSMEPA</span></div>
+        <p class="lead">200 đại biểu, bên lề Kỳ họp 25 Uỷ ban liên Chính phủ – đoàn Bulgaria do Phó Thủ tướng dẫn đầu.</p>
+        <ul class="hl">
+          <li><b>Ngành trọng tâm:</b> nông nghiệp &amp; thực phẩm, dược phẩm, công nghệ thông tin, cơ khí &amp; điện tử, mỹ phẩm, công nghiệp quốc phòng</li>
+        </ul>
+        <div class="facts row3">
+          <div class="fact"><div class="l">Thời gian</div><div class="v">14:00 – 17:30 · 08/12/2026</div></div>
+          <div class="fact"><div class="l">Địa điểm</div><div class="v">Khách sạn Majestic<small>1 Đồng Khởi, TP.HCM</small></div></div>
+          <div class="fact alert"><div class="l">Hạn đăng ký</div><div class="v">05/12/2026</div></div>
         </div>
-        <div class="rv">
-          <div class="facts" style="grid-template-columns:1fr;margin-top:0">
-            <div class="fact"><div class="l">Thời gian</div><div class="v">14:00 – 17:30, thứ Ba 08/12/2026</div></div>
-            <div class="fact"><div class="l">Địa điểm</div><div class="v">Sảnh Prima (tầng 5), Khách sạn Majestic<small>Số 1 Đồng Khởi, phường Sài Gòn, TP.HCM</small></div></div>
-            <div class="fact alert"><div class="l">Hạn đăng ký</div><div class="v">Trước 05/12/2026</div></div>
-            <div class="fact"><div class="l">Liên hệ</div><div class="v">Chị Thu Hằng – VIETRADE<small>0902 048 596 · hanghtt@vietrade.gov.vn</small></div></div>
-          </div>
-          <div class="actions">
-            <a class="btn btn-red" href="https://forms.gle/ujaG5vmZZufy9zB56" target="_blank" rel="noopener"><svg><use href="#i-arrow"/></svg>Đăng ký tham dự</a>
-            <a class="btn btn-ghost" href="https://drive.google.com/file/d/1uarFMF-3BynAc2dCuFNjPyAD48ZI1KID/view?usp=drive_link" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>Chương trình chi tiết</a>
-            <a class="btn btn-ghost" href="https://docs.google.com/spreadsheets/d/1U0Ww9lyG2xYcUsygeWSzh9at5ggxvTj7/edit?usp=sharing&amp;ouid=112185393101339003526&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener"><svg><use href="#i-list"/></svg>Doanh nghiệp Bulgaria</a>
-            <a class="btn btn-ghost" href="https://zalo.me/g/illdlvbbz16nnmqvrfim" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhóm Zalo diễn đàn</a>
-          </div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://forms.gle/ujaG5vmZZufy9zB56" target="_blank" rel="noopener"><svg><use href="#i-arrow"/></svg>Đăng ký tham dự</a>
+          <a class="btn btn-ghost" href="https://drive.google.com/file/d/1uarFMF-3BynAc2dCuFNjPyAD48ZI1KID/view?usp=drive_link" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>Chương trình</a>
+          <a class="btn btn-ghost" href="https://docs.google.com/spreadsheets/d/1U0Ww9lyG2xYcUsygeWSzh9at5ggxvTj7/edit?usp=sharing&amp;ouid=112185393101339003526&amp;rtpof=true&amp;sd=true" target="_blank" rel="noopener"><svg><use href="#i-list"/></svg>Doanh nghiệp Bulgaria</a>
+          <a class="btn btn-ghost" href="https://zalo.me/g/illdlvbbz16nnmqvrfim" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Nhóm Zalo</a>
         </div>
+        <p style="margin-top:12px;font-size:12.5px;color:var(--ink-2)">Liên hệ: chị Thu Hằng (VIETRADE) · 0902 048 596 · hanghtt@vietrade.gov.vn</p>
       </div>
     </article>
   </div>
@@ -462,31 +450,56 @@ section{position:relative}
 <!-- ══ TIN TRONG NƯỚC ══ -->
 <section class="sec dom-sec">
   <div class="wrap">
-    <div class="sec-head rv">
+    <div class="sec-head rv" style="margin-bottom:12px">
       <div>
-        <div class="kicker"><i></i>Tin trong nước · Hoạt động hội</div>
-        <h2 class="sec-title">Nhịp cầu đối ngoại</h2>
+        <div class="kicker"><i></i>Tin trong nước · Hội &amp; doanh nghiệp</div>
+        <h2 class="sec-title">Nhịp cầu kết nối</h2>
       </div>
     </div>
-    <article class="dom" id="thai-lan">
-      <figure class="rv">
-        <div class="news-media">
-          <img src="../media/thang-12-2026/quoc-khanh-thai-lan.jpg" alt="Đại diện HAWEE cùng khách mời tại Lễ kỷ niệm Quốc khánh Vương quốc Thái Lan, khách sạn Mai House Saigon, 02/12/2026" loading="lazy" width="1400" height="1050">
+
+    <!-- 03 THÁI LAN -->
+    <article class="brief first" id="thai-lan">
+      <div class="brief-fig rv">
+        <div class="brief-media photo">
+          <img src="../media/thang-12-2026/quoc-khanh-thai-lan.jpg" alt="Đại diện HAWEE cùng khách mời tại Lễ kỷ niệm Quốc khánh Vương quốc Thái Lan, Mai House Saigon, 02/12/2026" loading="lazy" width="1400" height="1050">
         </div>
         <div class="stamp" aria-label="50 năm quan hệ ngoại giao Việt Nam – Thái Lan"><b>50</b><span>năm<br>Việt Nam<br>Thái Lan</span></div>
-        <figcaption>Đại diện HAWEE cùng khách mời tại buổi lễ, Mai House Saigon, tối 02/12/2026.</figcaption>
-      </figure>
-      <div class="news rv" style="margin:0">
-        <div class="news-num">03 · Việt Nam – Thái Lan</div>
-        <h3>HAWEE dự Lễ kỷ niệm Quốc khánh Vương quốc Thái Lan tại TP.HCM</h3>
-        <div class="chips">
-          <span class="chip k">Đối ngoại</span><span class="chip k">50 năm quan hệ ngoại giao</span><span class="chip">Kết nối hiệp hội</span>
+      </div>
+      <div class="rv">
+        <div class="news-num">03 · Đối ngoại</div>
+        <h3>HAWEE mừng Quốc khánh Thái Lan, dấu mốc 50 năm quan hệ ngoại giao</h3>
+        <div class="chips tight"><span class="chip k">Đối ngoại</span><span class="chip k">Việt Nam – Thái Lan 1976 – 2026</span><span class="chip">Kết nối hiệp hội</span></div>
+        <p class="lead">Tối 02/12 tại Mai House Saigon, chị Trịnh Thị Tuyết Anh – Phó Chủ tịch, Trưởng Ban Đối ngoại – đại diện HAWEE dự lễ do Tổng Lãnh sự quán Thái Lan tổ chức.</p>
+        <ul class="hl">
+          <li><b>Mừng 3 dịp lễ ngày 5/12:</b> ngày sinh cố Quốc vương Bhumibol Adulyadej, Quốc khánh, Ngày của Cha</li>
+          <li><b>Khách mời:</b> Quyền Tổng Lãnh sự Wichulee Chotbenjakul, Phó Chủ tịch UBND TP.HCM Trần Văn Bảy, cùng cộng đồng doanh nghiệp hai nước</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 04 GESO -->
+    <article class="brief flip" id="geso">
+      <div class="brief-fig rv">
+        <div class="brief-media sq">
+          <span class="tag">Doanh nghiệp</span>
+          <img src="../media/thang-12-2026/geso-thaco-agri.jpg" alt="GESO ERP Farm đồng hành cùng THACO AGRI số hoá quản lý trang trại chuối" loading="lazy" width="1080" height="1080">
         </div>
-        <p class="lead">Tối 02/12/2026, tại khách sạn Mai House Saigon, chị Trịnh Thị Tuyết Anh – Phó Chủ tịch, Trưởng Ban Đối ngoại HAWEE – đại diện Hội tham dự Lễ kỷ niệm Quốc khánh Vương quốc Thái Lan do Tổng Lãnh sự quán Thái Lan tại TP.HCM tổ chức.</p>
-        <p>Buổi lễ mừng ba dịp lớn của Thái Lan ngày 5/12 hằng năm: ngày sinh cố Quốc vương Bhumibol Adulyadej, Quốc khánh và Ngày của Cha. Năm nay càng ý nghĩa khi hai nước cùng đánh dấu 50 năm thiết lập quan hệ ngoại giao (1976 – 2026).</p>
-        <p>Sự kiện có sự hiện diện của bà Wichulee Chotbenjakul, Quyền Tổng Lãnh sự Thái Lan tại TP.HCM; ông Trần Văn Bảy, Phó Chủ tịch UBND TP.HCM, cùng đại diện các cơ quan ngoại giao, hiệp hội và cộng đồng doanh nghiệp hai nước.</p>
-        <blockquote class="quote">Mỗi cuộc gặp gỡ đối ngoại là thêm một nhịp cầu – để nữ doanh nhân hội viên có thêm cơ hội giao thương bền vững.</blockquote>
-        <p>Thay mặt cộng đồng nữ doanh nhân TP.HCM, HAWEE gửi lời chúc mừng tới Tổng Lãnh sự quán, đất nước và nhân dân Thái Lan, đồng thời gặp gỡ lãnh đạo các hiệp hội doanh nghiệp và đối tác quốc tế, mở rộng mạng lưới đối ngoại cho hội viên.</p>
+      </div>
+      <div class="rv">
+        <div class="news-num">04 · Chuyển đổi số</div>
+        <h3>GESO số hoá trang trại chuối THACO AGRI cho hợp đồng 10 năm với Fresh Del Monte</h3>
+        <div class="chips tight"><span class="chip k">Nông nghiệp xuất khẩu</span><span class="chip k">Chuyển đổi số</span><span class="chip k">Quản trị nguồn lực (ERP)</span></div>
+        <p class="lead">GESO ERP FARM đồng hành cùng THACO AGRI quản trị vùng chuối xuất khẩu bằng dữ liệu – từ lô trồng, ngày công tới từng bao vật tư.</p>
+        <div class="nums">
+          <div><b>15,8 nghìn ha</b><span>chuối tại Lào, Campuchia, Việt Nam (2026)</span></div>
+          <div><b>512 nghìn tấn</b><span>mục tiêu xuất khẩu chuối tươi</span></div>
+          <div><b>10 năm</b><span>hợp đồng cung ứng Fresh Del Monte (Mỹ)</span></div>
+        </div>
+        <div class="chips tight"><span class="chip">Quản lý sản xuất</span><span class="chip">Kiểm soát vật tư, nhân lực</span><span class="chip">Phân tích dữ liệu vận hành</span><span class="chip">Chuẩn hoá quy trình</span></div>
+        <div class="actions">
+          <a class="btn btn-red" href="https://geso.vn/lien-he/" target="_blank" rel="noopener"><svg><use href="#i-arrow"/></svg>Đăng ký khảo sát &amp; demo</a>
+          <a class="btn btn-ghost" href="tel:+84844086886"><svg><use href="#i-phone"/></svg>084 408 6886</a>
+        </div>
       </div>
     </article>
   </div>
@@ -499,40 +512,29 @@ section{position:relative}
       <div class="rv">
         <div class="badge-soon">Nhá hàng · Dự kiến khai hội mùa Tết</div>
         <h2 class="fair-title">Chợ Tết HAWEE<span>Dạo trực tuyến – Chốt trực tiếp</span></h2>
-        <p class="fair-lead">Một khu chợ Tết đi dạo được ngay trên điện thoại: có cổng chào, có phố, có gian hàng của hội viên. Khách ghé gian, xem hàng, gửi yêu cầu mua hoặc báo giá – doanh nghiệp gọi lại và chốt đơn trực tiếp.</p>
-        <p>Mở bằng đường dẫn hoặc mã QR, không cần tải ứng dụng. Mùa đầu tập trung kết nối: không thanh toán trên web, mỗi đơn hàng là cuộc trò chuyện thật giữa chủ gian và khách.</p>
+        <p class="fair-lead">Khu chợ Tết trên điện thoại: khách dạo gian hội viên, gửi yêu cầu mua hoặc báo giá – doanh nghiệp gọi lại, chốt đơn trực tiếp.</p>
+        <p>Mở bằng đường dẫn hoặc mã QR · Không cần tải ứng dụng · Không thanh toán trên web</p>
         <div class="actions" style="margin-top:24px">
-          <a class="btn btn-gold" href="#dang-ky-gian"><svg><use href="#i-arrow"/></svg>Gửi thông tin sản phẩm Tết</a>
+          <a class="btn btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSc4LP_-RWHqcotldxXtAVwbpnrq5HLM1qBUvxV2KRovqNs1ig/viewform?usp=dialog" target="_blank" rel="noopener"><svg><use href="#i-arrow"/></svg>Đăng ký gian hàng Tết</a>
         </div>
       </div>
       <figure class="fair-shot rv">
         <img src="../media/thang-12-2026/cho-tet-p1.jpg" alt="Phối cảnh Chợ Tết HAWEE trực tuyến: cổng chào, quảng trường và các dãy phố gian hàng" loading="lazy" width="1600" height="900">
-        <figcaption>Phối cảnh khu chợ – bản demo ý tưởng</figcaption>
+        <figcaption>Phối cảnh Chợ Tết HAWEE trực tuyến</figcaption>
       </figure>
     </div>
 
     <div class="stats rv">
       <div class="stat"><b>100</b><span>gian hàng hội viên khi mở cửa</span></div>
-      <div class="stat"><b>5</b><span>phố Tết chia theo ngành hàng</span></div>
-      <div class="stat"><b>0đ</b><span>phí mở gian trong mùa đầu tiên</span></div>
+            <div class="stat"><b>0đ</b><span>phí mở gian trong mùa đầu tiên</span></div>
       <div class="stat"><b>24 giờ</b><span>mục tiêu gọi lại mỗi yêu cầu của khách</span></div>
-    </div>
-
-    <h3 class="sub-h rv">Năm phố, năm lời chúc</h3>
-    <p class="sub-p rv">Khách đi theo lời chúc Tết để tìm đúng món cần – mỗi phố một ngành hàng, mỗi gian một câu chuyện nữ doanh nhân.</p>
-    <div class="streets">
-      <div class="street rv" style="--c:#C9187F"><div class="roof"><svg><use href="#i-gift"/></svg></div><div class="nm">Phố</div><div class="bless">An Khang</div><div class="what">Quà biếu, hộp quà Tết</div></div>
-      <div class="street rv" style="--c:#B3122B"><div class="roof"><svg><use href="#i-cake"/></svg></div><div class="nm">Phố</div><div class="bless">Thịnh Vượng</div><div class="what">Bánh mứt, mâm cỗ ngày Tết</div></div>
-      <div class="street rv" style="--c:#7A3FB0"><div class="roof"><svg><use href="#i-dress"/></svg></div><div class="nm">Phố</div><div class="bless">Buôn May</div><div class="what">Áo dài, phụ kiện du xuân</div></div>
-      <div class="street rv" style="--c:#E8452F"><div class="roof"><svg><use href="#i-leaf"/></svg></div><div class="nm">Phố</div><div class="bless">Bán Đắt</div><div class="what">Chăm sóc sức khoẻ, sắc đẹp</div></div>
-      <div class="street rv" style="--c:#D99A16"><div class="roof"><svg><use href="#i-flower"/></svg></div><div class="nm">Phố</div><div class="bless">Lộc Phát</div><div class="what">Hoa Tết, trang hoàng nhà cửa</div></div>
     </div>
 
     <h3 class="sub-h rv">Từ chợ Tết quen thuộc tới trải nghiệm trên màn hình</h3>
     <p class="sub-p rv">Giữ nguyên nếp đi chợ Tết, thêm những tiện ích giúp gian hàng nhận được yêu cầu thật.</p>
     <div class="journey">
       <div class="jr rv"><div class="from">Cổng chợ</div><div class="to">Cổng chào gọi tên</div><div class="gain">Mỗi khách được chào bằng tên riêng và gợi ý 5 gian hợp nhu cầu.</div></div>
-      <div class="jr rv"><div class="from">Dãy phố hàng</div><div class="to">5 phố theo ngành</div><div class="gain">Dễ tìm đúng thứ cần, vẫn tự do ghé mọi gian.</div></div>
+      <div class="jr rv"><div class="from">Dãy phố hàng</div><div class="to">Phố hàng theo ngành</div><div class="gain">Dễ tìm đúng thứ cần, vẫn tự do ghé mọi gian.</div></div>
       <div class="jr rv"><div class="from">Sạp hàng</div><div class="to">Trang gian hội viên</div><div class="gain">Câu chuyện thương hiệu, 3 sản phẩm nổi bật, giá, tình trạng hàng.</div></div>
       <div class="jr rv"><div class="from">Hỏi giá, gửi đơn</div><div class="to">Tư vấn và báo giá</div><div class="gain">Khách lẻ hay doanh nghiệp đều gửi được số lượng, ngân sách, thời điểm.</div></div>
       <div class="jr rv"><div class="from">Hái lộc đầu xuân</div><div class="to">Tích lộc, hộ chiếu chợ Xuân</div><div class="gain">Ghé gian, gửi yêu cầu để tích lộc – mọi bao lì xì cùng giá trị.</div></div>
@@ -557,12 +559,13 @@ section{position:relative}
           <div><b>Một đầu mối</b>Nhận yêu cầu và gọi lại trong 24 giờ</div>
         </div>
         <div class="actions" id="fair-cta">
-          <a class="btn btn-red" href="tel:+84919479955"><svg><use href="#i-phone"/></svg>Gọi hotline giữ chỗ: 091 947 99 55</a>
+          <a class="btn btn-red" href="https://docs.google.com/forms/d/e/1FAIpQLSc4LP_-RWHqcotldxXtAVwbpnrq5HLM1qBUvxV2KRovqNs1ig/viewform?usp=dialog" target="_blank" rel="noopener"><svg><use href="#i-arrow"/></svg>Đăng ký gian hàng Tết</a>
+          <a class="btn btn-ghost" href="tel:+84919479955"><svg><use href="#i-phone"/></svg>Hotline 091 947 99 55</a>
         </div>
       </div>
       <aside class="prio rv">
         <h5>Gửi sớm – lên gian sớm</h5>
-        <div class="row"><div class="when">Ngay</div><div class="who"><b>Gửi thông tin sản phẩm Tết</b>Gian nào đủ nội dung sẽ được dựng và giới thiệu trước.</div></div>
+        <div class="row"><div class="when">Ngay</div><div class="who"><b><a href="https://docs.google.com/forms/d/e/1FAIpQLSc4LP_-RWHqcotldxXtAVwbpnrq5HLM1qBUvxV2KRovqNs1ig/viewform?usp=dialog" target="_blank" rel="noopener" style="text-decoration:underline">Điền form đăng ký gian</a></b>Gian nào đủ nội dung sẽ được dựng và giới thiệu trước.</div></div>
         <div class="row"><div class="when">Ưu tiên</div><div class="who"><b>Gói Toả Sáng &amp; Lan Toả</b>Được giữ chỗ và chọn vị trí trong phố trước.</div></div>
         <div class="row"><div class="when">Còn lại</div><div class="who"><b>Các gói hội viên khác</b>Đăng ký trước, nhận gian trước – theo thứ tự gửi đủ thông tin.</div></div>
         <small>Chương trình dự kiến – thông tin chi tiết sẽ được Ban Giao Thương cập nhật tới hội viên.</small>
